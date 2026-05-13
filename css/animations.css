@@ -1,0 +1,85 @@
+/* css/animations.css */
+
+/* Keyframes */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Animation Classes */
+.animate-fadein {
+  animation: fadeIn 1s ease-out forwards;
+  opacity: 0;
+  animation-delay: 0.3s;
+}
+
+.animate-slidein {
+  animation: slideIn 1s ease-out forwards;
+  opacity: 0;
+  animation-delay: 0.6s;
+}
+
+.animate-zoom {
+  animation: zoomIn 0.8s ease-out forwards;
+  opacity: 0;
+  animation-delay: 1s;
+}
+
+/* Make sure the animation starts when the page loads */
+.hero .headline,
+.hero .subtext,
+.hero .cta-btn {
+  will-change: transform, opacity;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.hero-btn::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: white;
+  top: 0;
+  left: -100%;
+  transition: all 0.3s ease;
+  z-index: -1;
+}
+
+.hero-btn:hover {
+  color: black;
+  border-color: white;
+}
+
+.hero-btn:hover::before {
+  left: 0;
+}
+
+.animate-zoom {
+  transition: transform 0.3s ease;
+}
+
+.animate-zoom:hover {
+  transform: scale(1.08);
+}

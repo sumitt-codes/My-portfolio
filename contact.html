@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Sumit Verma</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Sumit Verma</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-section">
+    <div class="contact-container animate-slidein">
+      <h1>Let’s Collaborate</h1>
+      <p>Have an idea, opportunity, or just want to say hello? Let’s connect and create something remarkable.</p>
+      
+      <form class="contact-form" onsubmit="event.preventDefault(); showSuccessMessage();">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-success hidden" id="successMessage">
+        <p>✅ Your message has been sent. Talk soon!</p>
+      </div>
+
+      <div class="social-links">
+        <a href="mailto:sumit@example.com">📧 sumit@example.com</a>
+        <a href="https://linkedin.com/in/sumitverma" target="_blank">🔗 LinkedIn</a>
+        <a href="https://github.com/sumitverma" target="_blank">🐱 GitHub</a>
+        <!-- Add more as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <script src="js/cursor.js"></script>
+  <script src="js/page-scroll.js"></script>
+  <script>
+    function showSuccessMessage() {
+      document.getElementById("successMessage").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>

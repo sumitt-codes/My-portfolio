@@ -1,0 +1,74 @@
+/* css/responsive.css */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .headline {
+    font-size: 2.5rem;
+  }
+
+  .subtext {
+    font-size: 1.1rem;
+  }
+
+  .cta-btn {
+    padding: 12px 32px;
+    font-size: 0.95rem;
+  }
+
+  .nav ul {
+    gap: 20px;
+  }
+}
+
+/* Mobile (landscape & portrait) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 10px;
+  }
+
+  .hero {
+    padding-top: 80px;
+    height: auto;
+  }
+
+  .headline {
+    font-size: 2rem;
+  }
+
+  .subtext {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .cta-btn {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .headline {
+    font-size: 1.8rem;
+  }
+
+  .subtext {
+    font-size: 0.95rem;
+  }
+
+  .cta-btn {
+    padding: 10px 20px;
+    font-size: 0.85rem;
+  }
+}
